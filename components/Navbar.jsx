@@ -22,6 +22,7 @@ const Navbar = () => {
 
   const navLinks = [
     { name: "Home", href: "#hero" },
+    { name: "Video", href: "#video" },
     { name: "Therapies", href: "#therapies" },
     { name: "Team", href: "#team" },
     { name: "Menu", href: "#menu" },

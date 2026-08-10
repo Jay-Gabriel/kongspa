@@ -2,6 +2,7 @@ const App = () => {
   const Navbar = window.Navbar;
   const Hero = window.Hero;
   const PromoSection = window.PromoSection;
+  const VideoShowcase = window.VideoShowcase;
   const Therapies = window.Therapies;
   const StaffSection = window.StaffSection;
   const MenuSection = window.MenuSection;
@@ -14,6 +15,9 @@ const App = () => {
 
       {/* Hero / Landing View */}
       <Hero />
+
+      {/* Video Showcase Section */}
+      <VideoShowcase />
 
       {/* Grand Opening Promo (hides automatically when expired) */}
       <PromoSection />

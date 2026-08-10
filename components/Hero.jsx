@@ -147,7 +147,45 @@ const Hero = () => {
           Experience unparalleled therapeutic scalp massage, herbal hair wash, and deep tissue restoration in a dark, masculine sanctuary designed exclusively for your recovery.
         </motion.p>
 
+        {/* CTA Buttons */}
+        <motion.div
+          custom={1.0}
+          initial="hidden"
+          animate="visible"
+          variants={entryVariants}
+          className="flex flex-col sm:flex-row items-center gap-4 mt-8"
+        >
+          <a
+            href="#social"
+            onClick={(e) => {
+              e.preventDefault();
+              const el = document.getElementById("social");
+              if (el) el.scrollIntoView({ behavior: "smooth" });
+              setTimeout(() => {
+                window.dispatchEvent(new CustomEvent("trigger-booking-highlight"));
+              }, 850);
+            }}
+            className="bg-gold hover:bg-gold-light text-black font-body font-semibold px-7 py-3.5 rounded-full flex items-center justify-center gap-2 transition-all duration-300 shadow-xl shadow-gold/20 hover:scale-[1.03] w-full sm:w-auto"
+          >
+            Đặt Lịch Ngay
+            <ArrowUpRight className="h-5 w-5 stroke-[3]" />
+          </a>
 
+          <a
+            href="#video"
+            onClick={(e) => {
+              e.preventDefault();
+              const el = document.getElementById("video");
+              if (el) el.scrollIntoView({ behavior: "smooth" });
+            }}
+            className="smoked-glass hover:bg-gold/10 text-white font-body font-medium px-6 py-3.5 rounded-full flex items-center justify-center gap-2.5 border border-gold/30 hover:border-gold/60 transition-all duration-300 hover:scale-[1.03] w-full sm:w-auto"
+          >
+            <div className="w-7 h-7 rounded-full bg-gold/20 flex items-center justify-center text-gold">
+              <PlayIcon className="h-3.5 w-3.5 ml-0.5" />
+            </div>
+            Xem Video Trải Nghiệm
+          </a>
+        </motion.div>
 
         {/* Stats Row */}
         <motion.div
